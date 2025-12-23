@@ -1,0 +1,414 @@
+@import url('https://fonts.googleapis.com/css2?family=Antic+Slab&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    min-height: 100vh;
+    background: url("bg.png") no-repeat center;
+    background-size: cover;
+    scroll-behavior: smooth;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+    backdrop-filter: brightness(80%);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 10%;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.735);
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+nav a:hover{
+    color: #e8f1ff;
+}
+
+.logo{
+    width: 100px;
+    cursor: pointer;
+}
+.logo:hover{
+    scale: 1.1;
+}
+
+.container{
+    margin-top: 15%;
+    text-align: center;
+    color: white;
+    opacity: 100%;
+}
+.container h1{
+    font-size: 60px;
+    text-transform: uppercase;
+    font-family: 'Merriweather', sans-serif;
+    margin: 30px;
+}
+.container p{
+    font-size: 36px;
+    font-family: "Antic Slab", sans-serif;
+    text-transform: capitalize;
+    margin: 20px;
+}
+
+.container .btn{
+    align-items: center;
+    background-color: #828282;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container .btn:hover{
+    background-color: #ccc;
+}
+
+.about-container {
+    max-width: 900px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px 40px;
+    border-radius: 15px;
+    color: #e8f1ff;
+    font-size: 20px;
+    line-height: 1.7;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.about-container h1 {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 20px;
+    font-family: "Antic Slab", sans-serif;
+}
+
+.about-container h2 {
+    text-align: center;
+    color: #ccc;
+    margin-top: 25px;
+    font-family: "Antic Slab", sans-serif;
+}
+
+.wrapper{
+    position: relative;
+    background-color: rgba(174, 174, 174, 0.317);
+    backdrop-filter: blur(10px);
+    width: 350px;
+    margin: 8% auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.wrapper h2{
+    text-align: center;
+    margin: 20px;
+    font-size: 36px;
+    color: white;
+    font-family: "Antic Slab", sans-serif;
+    letter-spacing: 4px;
+}
+
+.inputbox {
+  position: relative;
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+
+.inputbox input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1em;
+}
+
+.inputbox input:focus {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.inputbox label {
+  position: absolute;
+  top: 12px;
+  left: 30px;
+  color: #ccc;
+  pointer-events: none;
+  transition: 0.3s;
+  font-size: 0.9em;
+}
+
+.inputbox input:focus ~ label,
+.inputbox input:valid ~ label {
+  top: -20px;
+  font-size: 0.75em;
+  color: #cccccc;
+}
+
+.icon {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ccc;
+  font-size: 1.2em;
+}
+
+.forget{
+    text-align: end;
+    margin-right: 25px;
+}
+.forget a{
+    font-size: 12px;
+    color: #cccccc;
+}
+.forget a:hover{
+    text-decoration: underline;
+}
+
+.submit {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 40px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.submit:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.05);
+}
+
+.loginregister {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.loginregister p {
+    color: #ccc;
+    font-size: 0.9em;
+}
+
+.loginregister a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.loginregister a:hover {
+    color: #e8f1ff;
+    text-decoration: underline;
+}
+
+.logout-btn {
+    display: none;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #d93030;
+}
+
+.services-container {
+    width: 90%;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    color: white;
+}
+
+.trip-card {
+    background: rgba(255,255,255,0.12);
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.trip-card h3 {
+    margin-bottom: 8px;
+    color: white;
+}
+
+.trip-card button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    background-color: #828282;
+    color: white;
+    transition: 0.3s;
+}
+
+.trip-card button:hover {
+    background: #ccc;
+}
+
+#bookingList h3 {
+    color: red;
+}
+
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.modal-content h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #0078d7;
+}
+
+.modal-content label {
+  display: block;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.modal-content input,
+.modal-content select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.book-confirm-btn {
+  width: 100%;
+  background: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.book-confirm-btn:hover {
+  background: #005bb5;
+}
+
+.close-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.team-title {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team-card {
+    width: 320px;
+    border-radius: 12px;
+    border: 2px solid white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    
+}
+
+.team-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: fill;
+    margin-bottom: 15px;
+}
+
+.team-name {
+    font-size: 22px;
+    color: white;
+    margin: 10px 0 5px;
+}
+
+.team-role {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.team-desc {
+    font-size: 14px;
+    color: white;
+    line-height: 1.6;
+}

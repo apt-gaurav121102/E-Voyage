@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>E-Voyage | Services</title>
+</head>
+<body>
+    <nav>
+        <img src="logo.png" alt="logo" class="logo" />
+        <div class="navlinks">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+
+            <span id="welcomeUser" class="welcome-text"></span>
+        </div>
+    </nav>
+
+    <div class="services-container">
+        <h1>Available Bus Trips</h1>
+        <div id="tripList" class="trip-list"></div>
+
+        <h2>Your Bookings</h2>
+        <div id="bookingList" class="trip-list"></div>
+
+        <div id="login-msg" class="hidden">
+            <p>🔒 Please <a href="login.html">login</a> to book, add, or edit trips.</p>
+        </div>
+
+        <div id="bookingFormModal" class="modal hidden">
+            <div class="modal-content">
+                <span id="closeModal" class="close-btn">&times;</span>
+                <h2>Book Your Ticket</h2>
+
+                <form id="bookingForm">
+                <label for="passengerName">Full Name:</label>
+                <input type="text" id="passengerName" placeholder="Enter your name" required>
+
+                <label for="boardingStop">Boarding Stop:</label>
+                <select id="boardingStop" required></select>
+
+                <label for="seatCount">Number of Seats:</label>
+                <input type="number" id="seatCount" min="1" max="5" required>
+
+                <button type="submit" class="book-confirm-btn">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="logout.js"></script>
+<script src="script.js"></script>
+</html>
